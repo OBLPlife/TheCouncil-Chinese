@@ -196,7 +196,7 @@ def unpack_data(exe, output):
 
 def build(data, dest):
     version = re.search(r'const string Version = "([0-9.]+)";', (SRC/"Config.cs").read_text(encoding="utf8"))[1]
-    exe = dest / ("TheCouncil-ZH-v" + version + ".exe")
+    exe = dest / ("TheCouncil_CN_ZH_v" + version + ".exe")
     dest.mkdir(parents=True, exist_ok=True)
     compiler = Path(os.environ.get("WINDIR", r"C:\Windows")) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"
     need(compiler.is_file(), "需要 Windows x64 自带的 .NET Framework 4.x 编译器")
