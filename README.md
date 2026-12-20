@@ -2,7 +2,7 @@
 
 适用于 Steam《The Council（议会）》Complete Season 英文原版，覆盖全五章的简体中文重新精翻。
 
-本汉化以游戏英文原文为基础，参考法文资源、原版配音及相关资料进行交叉校勘，未沿用旧汉化译文。
+本汉化以游戏英文原文为基础，参考法文资源、原版配音及相关资料进行交叉校勘。
 
 **[下载汉化补丁（Releases）](https://github.com/OBLPlife/TheCouncil-Chinese/releases/latest)**
 
