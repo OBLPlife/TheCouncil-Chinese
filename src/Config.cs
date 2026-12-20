@@ -1,7 +1,7 @@
 internal partial class Patch {
     internal const string Version = "1.0.0";
     internal const string Title = "The Council · 议会 简体中文补丁 v" + Version;
-    internal const string Author = "";
+    internal const string Author = "OBLPlife";
     internal const string Suffix = ".glm";
     internal const string Additional = "Data/Packages/Loca_en_Main_0.cpk\nData/Packages/Databases_PC_Main_0.cpk\nData/Packages/Gui_Main_0.cpk";
     internal const string Marker = "The Council.exe";
