@@ -66,5 +66,3 @@
 ## 许可证
 
 本项目采用 [PolyForm Noncommercial License 1.0.0](LICENSE)，允许非商业使用、修改和分发；**禁止未经授权的商业使用及收费倒卖**。
-
-字体采用 [SIL Open Font License 1.1](NotoSansSC-OFL.txt)。
