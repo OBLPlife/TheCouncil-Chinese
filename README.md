@@ -9,7 +9,7 @@
 **安装汉化**
 
 1. 在 Steam 将游戏语言设为**英语**，退出游戏。
-2. 从 [Releases 发布页面](https://github.com/OBLPlife/TheCouncil-Chinese/releases) 下载 `TheCouncil-ZH-v1.0.0.exe`，放入游戏根目录（与 `The Council.exe` 在同一文件夹）。
+2. 从 [Releases 发布页面](https://github.com/OBLPlife/TheCouncil-Chinese/releases) 下载 `TheCouncil_CN_ZH_v1.0.0.exe`，放入游戏根目录（与 `The Council.exe` 在同一文件夹）。
 3. **双击 EXE → 点击「安装」**。出现完成提示后，从 Steam 正常启动游戏。
 
 **恢复英文原版**
