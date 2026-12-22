@@ -149,6 +149,18 @@ static PatchResult Execute(PatchWindow window,bool restoring) {
             window.FormClosing-=prevent;
             window.Text=Title;
         }
+        // Reading optional version metadata must never prevent the window opening.
+        if (result.Success) {
+            string version=null;
+            try {
+                if (File.Exists(Path.Combine(Root,Marker)))
+                    version=FileVersionInfo.GetVersionInfo(Resolve(Marker)).FileVersion;
+            } catch (IOException) { }
+              catch (UnauthorizedAccessException) { }
+              catch (Win32Exception) { }
+              catch (InvalidDataException) { }
+            window.AccessibleDescription="游戏版本 "+(String.IsNullOrEmpty(version)?"未标注":version)+" "+Author;
+        }
         return result;
     }
     [STAThread] static int Main(string[] args) {
@@ -159,23 +171,17 @@ static PatchResult Execute(PatchWindow window,bool restoring) {
             else return 2;
         }
         try {
-            RootCheck();
-            Application.EnableVisualStyles();
-            Application.SetCompatibleTextRenderingDefault(false);
             if(quiet || restore) {
                 var message=Run(restore,delegate(int i){});
                 if(!quiet) MessageBox.Show(message,Title,MessageBoxButtons.OK,MessageBoxIcon.Information);
                 else Console.WriteLine(message);
                 return 0;
             }
+            // Follow RoadRash30th-Chinese. Run checks the directory on each explicit action.
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
             PatchWindow window=null;
             window=new PatchWindow(Title,delegate(bool undo){return Execute(window,undo);});
-            string version=null;
-            if(File.Exists(Path.Combine(Root, Marker))) {
-                try { version=FileVersionInfo.GetVersionInfo(Resolve(Marker)).FileVersion; }
-                catch(Win32Exception) { }
-            }
-            window.AccessibleDescription="游戏版本 "+(String.IsNullOrEmpty(version)?"未标注":version)+" "+Author;
             using(window) Application.Run(window);
             return 0;
         } catch(Exception e) {
