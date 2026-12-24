@@ -6,6 +6,8 @@
 
 **[下载汉化补丁（Releases）](https://github.com/OBLPlife/TheCouncil-Chinese/releases/latest)**
 
+**兼容补丁请移步（重点改善游戏帧率表现）：[TheCouncil-Compatibility-Patch](https://github.com/OBLPlife/TheCouncil-Compatibility-Patch)**
+
 ## 安装与还原
 
 **安装汉化**
